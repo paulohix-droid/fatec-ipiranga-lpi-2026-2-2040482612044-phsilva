@@ -1,0 +1,44 @@
+CODIGO;TIPO;CATEGORIA;DESCRICAO;VALOR;MES;DIA;ATIVO
+1;1;1;Salário de janeiro;4200.0;1;5;true
+2;2;1;Aluguel apartamento janeiro;1450.0;1;10;true
+3;2;1;Conta de energia janeiro;165.5;1;15;true
+4;2;2;Supermercado mensal janeiro;680.0;1;12;true
+5;2;3;Combustível e transporte janeiro;290.0;1;18;true
+6;2;4;Farmácia medicamentos janeiro;120.0;1;20;true
+7;2;5;Mensalidade curso idiomas janeiro;380.0;1;22;true
+8;1;1;Salário de fevereiro;4200.0;2;5;true
+9;2;1;Aluguel apartamento fevereiro;1450.0;2;10;true
+10;2;2;Supermercado e feira fevereiro;980.0;2;14;true
+11;2;3;Manutenção preventiva moto;650.0;2;16;true
+12;2;4;Consulta odontológica;580.0;2;19;true
+13;2;5;Livros técnicos ADS;420.0;2;21;true
+14;2;6;Cinema e jantar fim de semana;340.0;2;24;true
+15;2;7;Conserto notebook;240.0;2;27;true
+16;1;1;Salário de março;4200.0;3;5;true
+17;1;2;Freela desenvolvimento web;850.0;3;18;true
+18;2;1;Aluguel apartamento março;1450.0;3;10;true
+19;2;1;Internet fibra e água março;210.0;3;12;true
+20;2;2;Compras supermercado março;740.0;3;15;true
+21;2;3;Abastecimento março;260.0;3;19;true
+22;2;6;Show de rock ingresso;220.0;3;25;true
+23;2;2;Pedido duplicado cancelado;95.0;3;26;false
+24;1;1;Salário de abril;4350.0;4;5;true
+25;2;1;Aluguel apartamento abril;1450.0;4;10;true
+26;2;2;Supermercado abril;810.0;4;13;true
+27;2;3;Transporte e estacionamento;310.0;4;17;true
+28;2;4;Exames laboratoriais rotina;290.0;4;20;true
+29;2;5;Assinatura plataforma estudos;180.0;4;23;true
+30;2;7;Presente aniversário família;190.0;4;28;true
+31;1;1;Salário de maio;4350.0;5;5;true
+32;1;3;Reembolso despesa viagem;320.0;5;14;true
+33;2;1;Aluguel apartamento maio;1450.0;5;10;true
+34;2;2;Supermercado e açougue maio;860.0;5;15;true
+35;2;3;Troca de óleo e pneus;430.0;5;19;true
+36;2;6;Viagem bate e volta litoral;480.0;5;24;true
+37;1;2;Venda equipamento usado;600.0;5;27;false
+38;1;1;Salário de junho;4350.0;6;5;true
+39;2;1;Aluguel apartamento junho;1450.0;6;10;true
+40;2;2;Supermercado junho;790.0;6;14;true
+41;2;5;Workshop arquitetura software;350.0;6;18;true
+45;2;2;-50;1.0;2;28;true
+46;2;2;0;1.0;2;1;true

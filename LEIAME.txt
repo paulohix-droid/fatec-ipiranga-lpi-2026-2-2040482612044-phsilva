@@ -1,0 +1,50 @@
+================================================================================
+PROJETO PRÁTICO - LINGUAGEM DE PROGRAMAÇÃO I (2º SEMESTRE DE 2026)
+TEMA 3: SISTEMA DE CONTROLE FINANCEIRO PESSOAL ("MINHAS FINANÇAS")
+================================================================================
+Instituição : FATEC Ipiranga - Pastor Enéas Tognini
+Curso       : Tecnologia em Análise e Desenvolvimento de Sistemas
+Professor   : Prof. Veríssimo
+Aluno       : Paulo Henrique da Silva
+RA          : 2040482612044
+
+--------------------------------------------------------------------------------
+1. AMBIENTE E VERSÃO DO JAVA UTILIZADA
+--------------------------------------------------------------------------------
+- JDK utilizado : Java SE 21 (compatível com Java 17 ou superior)
+- Codificação   : UTF-8
+
+--------------------------------------------------------------------------------
+2. ESTRUTURA DE ARQUIVOS DO PROJETO
+--------------------------------------------------------------------------------
+Raiz do projeto/
+ ├── src/
+ │    └── ControleFinanceiroPessoal.java   (Código-fonte completo do sistema)
+ ├── lancamentos.txt                       (Base inicial com 42 lançamentos)
+ ├── orcamentos.txt                        (Limites mensais das 7 categorias)
+ ├── resumo_anual.txt                      (Gerado pela opção 14 do menu)
+ └── LEIAME.txt                            (Este arquivo de instruções)
+
+--------------------------------------------------------------------------------
+3. COMO COMPILAR E EXECUTAR (A PARTIR DA PASTA RAIZ DO PROJETO)
+--------------------------------------------------------------------------------
+Importante: execute os comandos sempre a partir da PASTA RAIZ do projeto
+(onde se encontram lancamentos.txt e orcamentos.txt), e NÃO dentro de src/.
+
+1) Compilar o código-fonte:
+   javac -encoding UTF-8 -d bin src/ControleFinanceiroPessoal.java
+
+2) Executar o sistema:
+   java -cp bin ControleFinanceiroPessoal
+
+--------------------------------------------------------------------------------
+4. OBSERVAÇÕES SOBRE PERSISTÊNCIA
+--------------------------------------------------------------------------------
+- Na inicialização, o programa lê automaticamente 'orcamentos.txt' e
+  'lancamentos.txt' na pasta de execução e reconstrói os totalizadores.
+- Alterações em lançamentos (opções 1, 2, 3 e 4) gravam imediatamente em
+  'lancamentos.txt'.
+- Alterações em orçamentos (opção 9) gravam imediatamente em 'orcamentos.txt'.
+- A opção 0 (Sair) realiza uma gravação final de segurança antes de encerrar.
+- A opção 14 exporta o relatório consolidado para 'resumo_anual.txt'.
+================================================================================
